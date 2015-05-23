@@ -1,1 +1,1 @@
-iluhamega@yandex.ru
+iluhamega
